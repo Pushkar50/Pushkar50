@@ -1,23 +1,193 @@
 
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif"></img>
 <h1 align="center">Hi 👋, I'm Pushkar Prashant</h1>
-<h3 align="center">A frontend developer, digital marketing consultant and a vivid learner</h3>
 
+<h3 align="center">
+Solution Architect | Applied AI Engineering | LLM Systems | Enterprise AI
+</h3>
 
-- 🌱 I’m currently learning **React Native**
-
-- 🤝 I’m looking for help with **React Native**
-
-- 💬 Ask me about **Digital Marketing, HTML, CSS, JS, React**
-
-- 📫 How to reach me **career.pushkarprashant@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/pushkar_2410" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="pushkar_2410" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/pushkarprashant" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="pushkarprashant" height="30" width="40" /></a>
-<a href="https://instagram.com/pushkar.2410" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="pushkar.2410" height="30" width="40" /></a>
+<p align="center">
+Building intelligent, reliable and scalable AI-powered solutions.
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://webpack.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a> </p>
+---
+
+## 👨‍💻 About Me
+
+I am an Adobe-certified Solution Architect with 10+ years of experience in enterprise technology, solution architecture, data integration, marketing automation and digital transformation.
+
+My current focus is Applied AI Engineering, building AI-powered tools, intelligent agents, local AI applications and reliable LLM-based systems that solve real-world problems.
+
+I am passionate about combining enterprise architecture with artificial intelligence to build practical, scalable and production-ready solutions.
+
+- 🔭 Building AI-powered tools and intelligent automation solutions.
+- 🌱 Exploring LLM infrastructure, Agentic AI, RAG, MCP and local inference.
+- 🧠 Interested in AI reliability, evaluation, observability and performance optimization.
+- 🤝 Open to collaborating on open-source AI engineering projects.
+- 🎯 Interested in AI Engineering, Forward Deployed Engineering and AI Solution Architecture.
+- 💬 Ask me about Solution Architecture, Adobe Experience Cloud, Marketing Automation, Data Integration and AI-powered Automation.
+- 📫 Reach me at **career.pushkarprashant@gmail.com**
+
+---
+
+## 🚀 Current Focus Areas
+
+- Applied AI Engineering
+- Large Language Models (LLMs)
+- Agentic AI and Multi-Agent Systems
+- Model Context Protocol (MCP)
+- Retrieval-Augmented Generation (RAG)
+- Local AI and On-device Inference
+- LLM Evaluation and Observability
+- AI Infrastructure and Model Serving
+- Prompt Engineering and Optimization
+- Enterprise AI Architecture
+- Intelligent Workflow Automation
+- Deep Learning and Transformer Architecture
+
+---
+
+## 🛠️ Languages and Technologies
+
+### Programming Languages
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,js,html,css" />
+</p>
+
+### Backend, Frontend and Databases
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=nodejs,react,mysql" />
+</p>
+
+### AI Engineering Stack — Currently Exploring
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=pytorch,fastapi,postgres,redis,docker" />
+</p>
+
+- OpenAI and Anthropic APIs
+- Hugging Face
+- LangChain and LangGraph
+- Ollama and llama.cpp
+- FAISS and Qdrant
+- Model Context Protocol (MCP)
+- OpenTelemetry
+- LLM Evaluation Frameworks
+
+### Developer Tools
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,linux,bash" />
+</p>
+
+### Enterprise Technology
+
+- Adobe Experience Platform (AEP)
+- Adobe Journey Optimizer (AJO)
+- Adobe Real-Time CDP (RTCDP)
+- Adobe Campaign Classic (ACC)
+- Adobe Launch
+- Enterprise Solution Architecture
+- Marketing Automation
+- Customer Data Platforms
+- API Integration and Workflow Automation
+
+---
+
+## 🧪 AI Engineering Project Roadmap
+
+I am building a collection of open-source AI engineering tools focused on solving practical challenges in AI development, reliability, infrastructure and deployment.
+
+| Project | Description |
+|---------|-------------|
+| LLM Cost Estimator | Token consumption and cost estimation across AI models |
+| Prompt Regression | Automated prompt testing and regression detection |
+| MCP Inspector | Analyze and optimize MCP context consumption |
+| LLM Output Guard | Structured output validation and automatic retries |
+| RAG Chunk Lab | Compare document chunking and retrieval strategies |
+| Local LLM Benchmark | Benchmark local models for speed, memory and quality |
+| RAG Debugger | Diagnose retrieval and generation failures |
+| Agent Replay | Inspect, replay and debug AI agent execution |
+| Semantic Cache | Reduce redundant inference and evaluate cache accuracy |
+| Transformer Lab | Build GPT from scratch with attention visualization |
+| LLM Fine-tuning Lab | Experiment with LoRA, QLoRA and model adaptation |
+| LLM Serving Gateway | Unified inference gateway for local and cloud models |
+| Multimodal Document AI | Intelligent extraction from documents and images |
+| Enterprise AI Copilot | Secure enterprise knowledge and automation assistant |
+
+---
+
+## 🌟 Flagship Project — Local AI Studio
+
+> Private AI. Specialized assistants. No per-token charges.
+
+Local AI Studio is a planned local-first AI platform designed to enable users to create, customize and run specialized AI assistants directly on their computers.
+
+### Planned Capabilities
+
+- Automatic hardware detection and model recommendation
+- Local LLM installation and inference
+- Task-specific AI assistant creation
+- Private document processing and knowledge retrieval
+- Agentic workflows and tool integration
+- Structured output validation
+- Model benchmarking and performance optimization
+- AI execution tracing and debugging
+- Semantic caching
+- Cross-platform desktop application
+
+**Vision:** Make specialized AI accessible, private and affordable without depending on cloud-based inference.
+
+---
+
+## 💼 Professional Expertise
+
+- 10+ years of enterprise technology experience
+- Adobe-certified Solution Architect
+- Enterprise Solution Design and Architecture
+- AI-powered Tools and Workflow Automation
+- Customer Data Platforms and Data Integration
+- Marketing Technology and Campaign Architecture
+- Platform Upgrades and Migrations
+- Technical Leadership and Cross-functional Collaboration
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=Pushkar50&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Statistics" />
+</p>
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pushkar50&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="left">
+<a href="https://linkedin.com/in/pushkarprashant">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://twitter.com/pushkar_2410">
+<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
+</a>
+
+<a href="mailto:career.pushkarprashant@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://github.com/Pushkar50">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+</p>
+
+---
+
+<p align="center">
+<strong>Building AI systems that are not just intelligent, but reliable, efficient and useful.</strong>
+</p>
